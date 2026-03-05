@@ -26,8 +26,8 @@ Unlike traditional migration tools that freeze the main server thread, the **Col
 Follow these steps to initialize the synchronization:
 
 1.  **Extraction:** Locate your legacy `lwc.db` file (usually found in `/plugins/LWC/`).
-2.  **Staging:** Create a directory named `import` inside `/plugins/SmartLocks/`.
-3.  **Transfer:** Move the `lwc.db` into the `/plugins/SmartLocks/import/` sector.
+2.  **Staging:** A folder named `import` is created inside the `/plugins/SecureAutoSmartLocks/` folder.
+3.  **Transfer:** Move the `lwc.db` into the `/plugins/SecureAutoSmartLocks/import/` sector.
 4.  **Ignition:** Restart your server. SASL will automatically detect the uplink and begin the sequence.
 
 ---
