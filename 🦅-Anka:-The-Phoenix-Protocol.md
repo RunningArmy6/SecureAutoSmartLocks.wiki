@@ -31,13 +31,5 @@ When a sector is flagged as "Degraded," the protocol activates the following seq
 * **Development Roadmap:** Currently, Anka handles primary sector recovery. Future v2.9.x updates will introduce **Cross-Sector Integrity Checks** to ensure total server-wide consistency.
 
 ---
-
-## 📊 Status Tags
-When Anka is actively managing a sector, you may see the following logs:
-* `[ANKA-REPAIR]`: Active reconstruction of a corrupted sector.
-* `[ANKA-VERIFIED]`: Successful recovery and integrity check.
-* `[ANKA-ALERT]`: System could not resolve sector corruption; manual intervention required.
-
----
 *Architected by **Protocol-S Development***
 *Lead Architect: **RunningArmy6***
