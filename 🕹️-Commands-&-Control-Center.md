@@ -12,7 +12,7 @@ These commands are available to all survivors to manage their protected assets.
 | :--- | :--- | :--- |
 | `/sasl help` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Displays the Protocol-S command manual. |
 | `/sasl keys` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Shows a summary of your active locks and keys. |
-| `/sasl list` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Lists detailed information about your secured sectors. |
+| `/sasl list` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Lists basic information about your safe sectors. (Shows the total number) |
 | `/sasl trust <player>` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Grants a player access to your locks. |
 | `/sasl untrust <player>`| ![Generic](https://img.shields.io/badge/Status-Public-green) | Revokes access from a previously trusted player. |
 | `/sasl alert` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Toggles security breach notifications. |
