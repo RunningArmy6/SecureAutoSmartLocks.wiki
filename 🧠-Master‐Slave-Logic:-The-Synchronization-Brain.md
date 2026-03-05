@@ -27,14 +27,6 @@ Doors are notoriously difficult to secure because they consist of two separate b
 * **Master Designation:** The **Bottom Block** is always the Master.
 * **Shadow Filtering:** Our **Zero-Duplication Protocol** ignores the upper block's coordinates during migration and saving. This prevents database bloat and ensures that commands like `/keys` show the actual number of doors, not the number of door-halves.
 
----
-
-## 🛠️ Technical Implementation (For Admins)
-SASL uses **Persistent Data Container (PDC)** tags to mark blocks:
-* `2.8.2-M`: Indicates a Master block (Primary Data).
-* `2.8.2-S`: Indicates a Slave block (Mirror Data).
-
-This dual-layer tagging ensures that even if the YAML/SQL database is temporarily unreachable, the physical block "remembers" its role within the structure.
 
 ---
 
