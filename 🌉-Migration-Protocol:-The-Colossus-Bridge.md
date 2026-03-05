@@ -8,6 +8,12 @@ The **Colossus Bridge** is a state-of-the-art asynchronous migration engine inte
 
 ---
 
+### ⚠️ Critical Security & Data Backup
+> [!IMPORTANT]
+> **Data Integrity Protocols:** Migration is a structural operation. **Always perform a full backup of your server data before initiating the Colossus Bridge.** While we utilize read-only streams to ensure 0% risk to your original `lwc.db`, a system backup is the foundational pillar of any secure server environment.
+
+---
+
 ## 🛰️ Orbital Architecture (How it Works)
 Unlike traditional migration tools that freeze the main server thread, the **Colossus Bridge** operates entirely in a dedicated background worker. 
 
@@ -48,13 +54,13 @@ The engine uses real-time visual tags to track the state of each synchronized se
 ---
 
 ## ⚡ Scalability & Future Horizons
-The current **YAML Core** is optimized for mid-to-high traffic servers. However, for elite-tier networks, we have a roadmap.
+The current **YAML Core** is optimized for mid-to-high traffic servers. As we are currently in **Beta+ development**, we are actively expanding compatibility.
 
-> [!IMPORTANT]
-> **Performance Threshold:** Once your database reaches **50,000+ active sectors**, boot sequence latency may increase.
+> [!CAUTION]
+> **Performance Threshold:** Once your database reaches **50,000+ active sectors**, boot sequence latency may increase due to YAML file I/O limits.
 >
-> **The Evolution (v2.9.x Vault Engine):** We are currently architecting the **Protocol-S Vault Engine**. This will transition the ecosystem to native **SQL/MySQL/H2** clusters, designed to manage millions of entries with sub-millisecond retrieval speeds.
+> **The Evolution (v2.9.x Vault Engine):** We are architecting the **Protocol-S Vault Engine**. This update will transition the ecosystem to native **SQL/MySQL/H2 Clusters**, designed to handle millions of entries with sub-millisecond query speeds and multi-plugin support.
 
 ---
-*Developed by **Protocol-S Development***
+*Architected by **Protocol-S Development***
 *Lead Architect: **RunningArmy6***
