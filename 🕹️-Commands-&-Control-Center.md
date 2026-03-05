@@ -37,10 +37,6 @@ The core engine commands require high-level authorization.
 ## ✨ Visual Protocols (Animations)
 SASL isn't just about security; it’s about feedback. We use **Particle & Sound Synchronization** to confirm actions:
 
-* **[Guardian Shield]**: A visual shield effect appears when a lock is blocked or protected.
-* **[Unlock Pulse]**: A distinct auditory and visual cue when a sector is successfully accessed.
-* **[Status Calculating]**: Subtle visual indicators while the Master-Slave logic is processing a sector.
-
 ---
 
 ## ⚠️ Cooldown Enforcement
