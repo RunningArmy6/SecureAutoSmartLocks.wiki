@@ -1,43 +1,46 @@
 # 🏛️ Protocol-S: Colossus Integrity Suite
-### *The Next-Generation Security Framework for Minecraft*
+### *The Next-Generation Security Architecture for Minecraft*
 
-![System](https://img.shields.io/badge/System-Operational-brightgreen?style=for-the-badge)
-![Protocol](https://img.shields.io/badge/Core-SASL--Colossus-blue?style=for-the-badge)
-![Encryption](https://img.shields.io/badge/Data-PDC--Enabled-red?style=for-the-badge)
+![Version](https://img.shields.io/badge/Suite-Colossus--v2.8.2-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/System-Active-brightgreen?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-Welcome to the command center. **SecureAutoSmartLocks (SASL)** is not merely a locking plugin; it is a high-performance synchronization framework engineered for absolute data integrity. We redefine security by shifting from traditional block-based locks to a **Hybrid-Persistence Model**, combining real-time PDC tagging with background-processed maintenance protocols.
+Welcome to the **Protocol-S Command Center**. **SecureAutoSmartLocks (SASL)** is not merely a locking utility; it is a high-performance **Synchronization Framework** engineered to provide absolute data integrity for modern Minecraft servers.
 
 ---
 
-## ⚡ System Modules
-Our architecture is divided into specialized modules. Navigate through the documentation below to understand the mechanics of the Colossus Suite:
+## ⚡ System Architecture
+The Colossus Suite shifts from legacy, resource-intensive operations to a **Hybrid-Persistence Model**. By leveraging **Persistent Data Container (PDC)** storage and asynchronous background workers, we ensure bulletproof protection with **0% impact on server TPS**.
 
-| Module | Operational Focus |
+---
+
+## 🛰️ Module Access Portal
+Access the specific technical protocols via the index below:
+
+| Protocol | Description |
 | :--- | :--- |
-| **[Installation Guide]** | Quick-start deployment for the Colossus security framework. |
-| **[Migration Protocol]** | The "Colossus Bridge" for zero-downtime transition from legacy LWC systems. |
-| **[Master-Slave Logic]** | Deep dive into our physics-aware structural synchronization. |
-| **[Brutal Station]** | Autonomous data maintenance and ghost-data liquidation engine. |
-| **[Commands & Permissions]** | Complete command manual and authorization protocols. |
+| **[Installation Guide]** | Full deployment workflow for a secure server environment. |
+| **[Migration Protocol]** | The Colossus Bridge: LWC to SASL seamless integration. |
+| **[Master-Slave Logic]** | The core brain for structural synchronization (Double Chests/Doors). |
+| **[Brutal Station]** | Autonomous purge protocol for ghost data & sector maintenance. |
+| **[Phoenix Protocol]** | Anka: Real-time autonomous data recovery & repair. |
+| **[Commands & Permissions]** | System control interface and authorization manual. |
 
 ---
 
-## 🚀 Why Protocol-S?
+## 🚀 The Protocol-S Advantage
+> [!TIP]
+> **Engineering Philosophy:** We prioritize **Data Integrity** over raw functionality. Our systems are built to self-repair, auto-purge, and scale dynamically with your server's needs.
 
-> [!IMPORTANT]
-> **Performance-First Design:** Unlike legacy systems that bottleneck the main server thread, SASL utilizes asynchronous background workers to ensure 0% impact on TPS.
-
-* **🛡️ Hybrid-Persistence:** Dual-layer protection (PDC + Optimized Storage) for maximum reliability.
-* **🤖 Autonomous Purge:** The "Brutal Station" engine keeps your database lean, liquidating ghost and expired data.
-* **⛓️ Zero-Duplication:** Smart detection for doors and chests that prevents database bloat.
-* **📈 Scalable Roadmap:** Currently optimized for up to 50K locks, with the upcoming **Vault Engine (v2.9.x)** arriving for native SQL clustering.
+* **High Performance:** Asynchronous processing for all heavy data tasks.
+* **Structural Awareness:** Understanding Minecraft block physics (Master-Slave Logic).
+* **Self-Healing:** The Phoenix Protocol (Anka) ensures sector consistency.
+* **Future-Proof:** Scalable architecture prepared for upcoming SQL Vault integration.
 
 ---
 
-## 🌐 Community & Support
-* **[Official Modrinth Page]** | Access the latest binaries and version history.
-* **[GitHub Repository]** | View source code and contribute to our development.
-* **[Issue Tracker]** | Report bugs or request protocol enhancements.
+## ⚠️ Integrity Notice
+*SASL is currently in **Active Development (Beta+)**. Always maintain system backups during migration sequences. For enterprise-level networks (50K+ locks), we recommend staying updated with our **v2.9.x Roadmap** regarding SQL cluster scaling.*
 
 ---
 
