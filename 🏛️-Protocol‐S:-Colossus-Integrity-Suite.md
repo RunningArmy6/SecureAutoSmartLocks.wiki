@@ -1,4 +1,3 @@
-# 🏛️ Protocol-S: Colossus Integrity Suite
 ### *The Next-Generation Security Framework for Minecraft*
 
 ![Status](https://img.shields.io/badge/System-Active-brightgreen?style=for-the-badge)
