@@ -20,13 +20,8 @@ Standard Minecraft behavior often causes issues when half of a locked chest is b
 3.  **Prevention:** This prevents the "Slave" part from becoming a ghost block or dropping items as a vanilla entity, ensuring 100% item security.
 
 ---
-
-## 🚪 Door Integrity (Vertical Sync)
-Doors are notoriously difficult to secure because they consist of two separate blocks (Upper and Lower). 
-
-* **Master Designation:** The **Bottom Block** is always the Master.
-* **Shadow Filtering:** Our **Zero-Duplication Protocol** ignores the upper block's coordinates during migration and saving. This prevents database bloat and ensures that commands like `/keys` show the actual number of doors, not the number of door-halves.
-
+>[!Note]
+>⚠️ Development Scope: Door synchronization support will be introduced starting with version 2.8.2. Until then, Master‑Slave Logic applies only to double chests and similar multi‑block containers.
 
 ---
 
