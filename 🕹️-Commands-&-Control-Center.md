@@ -1,21 +1,23 @@
 ### *Command Protocols for the Colossus Suite*
 
 All commands are executed via the primary interface: `/sasl <command>`. 
-*To maintain server stability, a **6-second global cooldown** is enforced between command executions.*
 
 ---
 
 ## 🛠️ User Commands
 These commands are available to all survivors to manage their protected assets.
 
-| Command | Status | Description |
+| Command | Action Description | Access Level |
 | :--- | :--- | :--- |
-| `/sasl help` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Displays the Protocol-S command manual. |
-| `/sasl keys` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Lists and provides detailed information about all your active locks (advanced). |
-| `/sasl list` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Lists basic information about your safe sectors. (Shows the total number) |
-| `/sasl trust <player>` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Grants a player access to your locks. |
-| `/sasl untrust <player>`| ![Generic](https://img.shields.io/badge/Status-Public-green) | Revokes access from a previously trusted player. |
-| `/sasl alert` | ![Generic](https://img.shields.io/badge/Status-Public-green) | Toggles security breach notifications. |
+| ` /sasl help ` | **INITIATE** — Opens the comprehensive documentation suite. | ![Level](https://img.shields.io/badge/USER-Personal-blue?style=flat-square) |
+| ` /sasl keys ` | **QUERY** — Shows the type and number of all active locks (advanced). | ![Level](https://img.shields.io/badge/USER-Personal-blue?style=flat-square) |
+| ` /sasl list ` | **SCAN** — It simply shows the total number of all local locks. | ![Level](https://img.shields.io/badge/USER-Personal-blue?style=flat-square) |
+| ` /sasl Info ` | **INFORMATION** — It provides information about who owns the property. | ![Level](https://img.shields.io/badge/USER-Personal-blue?style=flat-square) |
+| ` /sasl trust <player> ` | **AUTHORIZE** —It grants limited access privileges. | ![Level](https://img.shields.io/badge/USER-Personal-blue?style=flat-square) |
+| ` /sasl untrust <player> ` | **REVOKE** — Terminates access permissions for an entity. | ![Level](https://img.shields.io/badge/USER-Personal-blue?style=flat-square) |
+| ` /sasl alert ` | **TOGGLE** — Modifies real-time breach notifications. | ![Level](https://img.shields.io/badge/USER-Personal-blue?style=flat-square) |
+| ` /sasl changelog ` | **UPDATE** — Displays recent Colossus Integrity updates. | ![Level](https://img.shields.io/badge/USER-Personal-blue?style=flat-square) |
+| ` /sasl reload ` | **REBOOT** — Performs a hard-refresh of core config files. | ![Level](https://img.shields.io/badge/ADMIN-Owner-red?style=flat-square) |
 
 ---
 
@@ -28,9 +30,6 @@ The core engine commands require high-level authorization.
 * **Protocol:** Re-initializes the entire SASL engine and storage.
 * **Wait Time:** This command has a **10-minute cooldown** to prevent engine stress and ensure data integrity.
 
-### `/sasl changelog`
-![Status](https://img.shields.io/badge/Status-Info-blue)
-* Displays the evolution of the Colossus Suite and recent modifications.
 
 ---
 
@@ -39,10 +38,11 @@ SASL isn't just about security; it’s about feedback. We use **Particle & Sound
 
 ---
 
-## ⚠️ Cooldown Enforcement
-To prevent command spam and ensure the **Protocol-S** runs with 0% impact on TPS:
-1. **General Cooldown:** 6 Seconds between any `/sasl` command.
-2. **Reload Lockout:** 10 Minutes after every `/sasl reload` execution.
+>[!TiP]
+>## ⚠️ Cooldown Enforcement
+>To prevent command spam and ensure the **Protocol-S** runs with balanced on TPS:
+>1. **General Cooldown:** 6 Seconds between any `/sasl` command.
+>2. **Reload Lockout:** 10 Minutes after every `/sasl reload` execution.
 
 ---
 *Architected by **Protocol-S Development***
