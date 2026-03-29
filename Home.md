@@ -43,7 +43,8 @@ Engineering Philosophy: We prioritize Data Integrity over raw functionality. Our
 
 ---
 
-## ⚠️ Integrity Notice
+>[!warning]
+> ⚠️ Integrity Notice
 SASL is currently in Active Development (Beta+). Always maintain system backups during migration sequences. For enterprise‑level networks (50K+ locks), we recommend following the v2.9.x Roadmap regarding SQL cluster scaling and preparing for the Framework transition in v3.0.x.
 
 ---
