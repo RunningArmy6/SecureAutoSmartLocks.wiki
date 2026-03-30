@@ -3,7 +3,7 @@
 
 ![Version](https://img.shields.io/badge/Suite-Colossus--v2.8.1-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/System-Active-brightgreen?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![License](https://img.shields.io/badge/License-ARR-green?style=for-the-badge)
 
 Welcome to the Protocol‑S Command Center.
 SecureAutoSmartLocks (SASL) is not merely a locking utility; it is a high‑performance Synchronization Framework engineered to provide consistent data integrity for modern Minecraft servers.
