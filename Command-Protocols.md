@@ -1,4 +1,3 @@
-# ⚓ Command Protocols
 ### Colossus v2.8.2 — Command Interface & Administrative Operations
 
 SecureAutoSmartLocks provides a centralized command interface for managing protected blocks, access permissions, security notifications, and legacy data migration.
