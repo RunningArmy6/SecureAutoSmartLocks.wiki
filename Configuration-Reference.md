@@ -1,5 +1,3 @@
-# Configuration Reference
-
 The **Configuration Reference** documents every configuration section currently defined in the SASL `config.yml` file for **SecureAutoSmartLocks v2.8.2 — Event Horizon**.
 
 It explains the available options, their default values, and the parts of the plugin they control. This page is intended as a technical reference for server owners and administrators.
