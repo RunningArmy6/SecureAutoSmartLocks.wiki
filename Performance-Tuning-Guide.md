@@ -876,7 +876,7 @@ These mechanisms help manage workload, but they do not eliminate the need for ad
 - [Configuration Reference](Configuration-Reference) — Complete explanation of the available `config.yml` settings.
 - [Storage Architecture](Storage-Architecture) — Repository design and persistent lock storage.
 - [Automation Chain](Automation-Chain) — Ownership-aware hopper and hopper-minecart transfer handling.
-- [SASL — Project Chronicle](SASL — Project Chronicle) — Project history and architectural evolution.
+- [SASL — Project Chronicle](SASLProjectChronicle) — Project history and architectural evolution.
 
 ---
 
