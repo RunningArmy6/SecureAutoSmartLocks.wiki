@@ -1,5 +1,3 @@
-# Storage Architecture
-
 ## Overview
 
 SecureAutoSmartLocks (SASL) uses a hybrid persistence architecture built around two complementary storage mechanisms:
