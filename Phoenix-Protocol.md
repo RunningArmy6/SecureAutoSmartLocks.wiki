@@ -1,4 +1,3 @@
-# 🐦‍🔥 Phoenix Protocol
 ### Colossus v2.8.2 — Chunk Recovery & Lock Data Reconstruction
 
 The Phoenix Protocol is the chunk-load recovery subsystem of the Colossus Core Engine. Its primary responsibility is to detect and reconcile missing or incomplete lock records when a Minecraft chunk becomes available.
