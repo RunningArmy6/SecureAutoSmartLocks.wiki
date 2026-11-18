@@ -1,4 +1,3 @@
-# Performance Tuning Guide
 
 The **Performance Tuning Guide** explains how to configure and evaluate SecureAutoSmartLocks (SASL) under different server conditions.
 
