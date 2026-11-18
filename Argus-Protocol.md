@@ -1,4 +1,3 @@
-# 🛰️ Argus Protocol
 ### Colossus v2.8.2 — Lock Integrity & Ghost Data Detection
 
 ![Version](https://img.shields.io/badge/SASL-v2.8.2-blue?style=for-the-badge)
