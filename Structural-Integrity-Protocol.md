@@ -1,4 +1,3 @@
-# ⚓ Structural Integrity Protocol
 ### Colossus v2.8.2 — Multi-Block Geometry & Master Resolution
 
 Traditional locking systems often treat every block as an independent object. SecureAutoSmartLocks (SASL) takes a different approach.
