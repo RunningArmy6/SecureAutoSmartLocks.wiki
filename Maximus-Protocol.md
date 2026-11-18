@@ -1,4 +1,3 @@
-# 🧹 Maximus Protocol
 ### Colossus v2.8.2 — Memory Watchdog & Cache Maintenance Engine
 
 A complex locking system continuously generates temporary runtime data.
