@@ -1,4 +1,3 @@
-# ⚔️ Executioner Protocol
 ### Colossus v2.8.2 — Final Lock Purge & Repository Cleanup Engine
 
 A lock system requires more than detecting invalid or obsolete records. It must also ensure that their associated runtime data, physical block metadata and repository entries are properly handled.
