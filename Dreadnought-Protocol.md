@@ -1,4 +1,3 @@
-# ⚓ Dreadnought Protocol
 ### Colossus v2.8.2 — Legacy Data Migration Engine
 
 ![Version](https://img.shields.io/badge/SASL-v2.8.2-blue?style=for-the-badge)
