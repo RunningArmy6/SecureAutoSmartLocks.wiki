@@ -1,5 +1,3 @@
-# ⚙️ Automation Chain
-
 ### Colossus v2.8.2 — Ownership-Aware Item Transfer Protection
 
 The Automation Chain is SASL's ownership-aware protection layer for automated inventory transfers.
