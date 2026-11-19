@@ -158,7 +158,7 @@ Each component has a distinct responsibility within the wider SASL architecture.
 | [Migration Protocol](Migration-Protocol) | Supported legacy migration workflows |
 | [Commands & Permissions](Commands-and-Permissions) | Command and permission reference |
 | [Automation Chain](Automation-Chain) | Hopper and hopper-minecart transfer protection |
-| [Lock Synchronization](Lock-Synchronization) | Double-chest and multi-block lock behavior |
+| [Structural Integrity Protocol](Structural-Integrity-Protocol) | Double-chest and multi-block lock behavior |
 
 ---
 
