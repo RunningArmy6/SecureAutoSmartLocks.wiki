@@ -154,7 +154,6 @@ Each component has a distinct responsibility within the wider SASL architecture.
 
 | Documentation | Purpose |
 | :--- | :--- |
-| [Installation Guide](Installation-Guide) | Installation and initial configuration |
 | [Migration Protocol](Migration-Protocol) | Supported legacy migration workflows |
 | [Commands & Permissions](Commands-and-Permissions) | Command and permission reference |
 | [Automation Chain](Automation-Chain) | Hopper and hopper-minecart transfer protection |
