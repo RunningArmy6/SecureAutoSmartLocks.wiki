@@ -28,8 +28,6 @@ The following commands are available to players with the required SASL permissio
 | `/sasl alert` | ALERT TOGGLE | Enables or disables security breach notifications for the targeted property. |
 | `/sasl keys` | INVENTORY | Displays the executing player's active in-memory locks grouped by block type. |
 | `/sasl changelog` | CHANGELOG | Displays the latest available release notes. |
-| `/sasl changelog list` | VERSION INDEX | Displays the available changelog version headers. |
-| `/sasl changelog <version>` | VERSION DETAILS | Displays the changelog entries for a specified version. |
 
 ### Targeted Property Operations
 
