@@ -5,7 +5,7 @@
 ![Project](https://img.shields.io/badge/Project-SecureAutoSmartLocks-blue?style=for-the-badge)
 ![Origin](https://img.shields.io/badge/Origin-Genesis%20Lock-orange?style=for-the-badge)
 ![Architecture](https://img.shields.io/badge/Architecture-Colossus-gold?style=for-the-badge)
-![Development](https://img.shields.io/badge/Current%20Development-2.8.2-brightgreen?style=for-the-badge)
+![Release](https://img.shields.io/badge/Latest%20Release-2.8.2-brightgreen?style=for-the-badge)
 
 > Every version had a purpose. Every mistake became a lesson. Every improvement prepared the foundation for what came next.
 
@@ -312,7 +312,7 @@ It did not yet introduce the full specialist architecture of 2.8.2, but it estab
 
 ### *The Evolution of the Colossus Architecture*
 
-**Status:** In Development · Not Yet Released
+**Release Date:** 29 November 2026
 
 Event Horizon represents one of the largest architectural transformations in SASL's history.
 
@@ -324,7 +324,7 @@ Phoenix also underwent substantial development and evolved into a more complete 
 
 ### The Colossus Specialist Systems
 
-The current architecture contains five specialist components:
+The 2.8.2 architecture contains five specialist components:
 
 | Component | Primary Responsibility |
 | :--- | :--- |
@@ -394,7 +394,7 @@ Its current implementation includes:
 - Transfer-denial caching.
 - Memory-aware cache maintenance.
 
-The hopper minecart ownership cache is a new addition in this development line.
+The hopper minecart ownership cache is a new addition in this release.
 
 ### A Different Architecture
 
@@ -439,15 +439,15 @@ The central idea has remained consistent:
 
 ### *Beyond Event Horizon*
 
-Version 2.8.2 is still under development.
+With Event Horizon released, the next planned development stage is **2.8.3**.
 
-The next planned development stage is **2.8.3**, with several architectural goals:
+Its current architectural goals include:
 
 - **God Class Separation:** Further separation of oversized classes and responsibilities.
 - **LWC Rights Migration:** More comprehensive migration of legacy access rights, including supported public, password and trust-related permissions.
 - **SQL / MariaDB Support:** Expansion beyond the current YAML-backed repository implementation.
 
-These are planned improvements, not completed 2.8.2 features.
+These are planned improvements, not features included in the 2.8.2 release.
 
 The long-term objective is to continue improving SASL's architecture without losing the original purpose that started the project.
 
@@ -461,7 +461,7 @@ It survived the end of that server, evolved beyond its original purpose and beca
 
 The early implementation relied on a small Java class and a basic YAML structure.
 
-The current development architecture includes repository abstractions, persistent block and chunk data, recovery systems, migration infrastructure, automation security and specialized maintenance components.
+The 2.8.2 release architecture includes repository abstractions, persistent block and chunk data, recovery systems, migration infrastructure, automation security and specialized maintenance components.
 
 The journey from Genesis Lock to Event Horizon was not defined by how many features could be added.
 
@@ -469,7 +469,7 @@ It was defined by how each generation of the project learned from the previous o
 
 > **A project that started with six friends and a simple locking idea eventually grew into the Colossus architecture.**
 
-And the development continues.
+Event Horizon marks another milestone in that journey.
 
 ---
 
@@ -483,7 +483,8 @@ And the development continues.
 | Lead Architect | RunningArmy6 |
 | First Public Release | 2.5.0 |
 | First Release Date | 22 January 2026 |
-| Current Development Version | 2.8.2 — Event Horizon |
+| Latest Release | 2.8.2 — Event Horizon |
+| Latest Release Date | 29 November 2026 |
 | Distribution Platforms | CurseForge, Modrinth |
 | Source Code & Documentation | GitHub |
 
